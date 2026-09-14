@@ -23,6 +23,7 @@ Bot Telegram untuk layanan Request Premium AM dan pengecekan status API. Dilengk
 - Akun Vercel (https://vercel.com) (untuk mode webhook/production)
 - Bot Token dari @BotFather (https://t.me/botfather)
 - API Key backend (SAAW_KEY)
+- Support panel pterodactyl
 
 ---
 
